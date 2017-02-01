@@ -2,7 +2,7 @@
 
  Example Command:
  ```
- cf ic cpi ibmcom/csync registry.ng.bluemix.net/your_namespace/test_image_name:csynctest
+ cf ic cpi ibmcom/csync registry.ng.bluemix.net/{your_namespace}/{test_image_name}:{tag_name}
  ```
 
 2.Once you have the csync image in your bluemix registry, sign in to your [Bluemix Console](https://console.ng.bluemix.net/dashboard/containers)
@@ -24,5 +24,7 @@
 6.Bluemix will start building your container:
 
 Once the container is running, check the `Container Details`. If the Public IP says `None`, click the arrow and choose the IP address to use or choose `Request and Bind Public IP`.
+
+![CSync Image](https://github.com/csync/csync-server/blob/master/images/running.png)
 
 7.Use this IP address as `Host` and 6005 as your `Port` when connecting to csync in your application.

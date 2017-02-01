@@ -13,11 +13,11 @@
 
 3.Select the CSync image you uploaded. 
 
-![CSync Image](https://github.ibm.com/MIL/dori/blob/master/images/selectCsync.png)
+![CSync Image](https://github.com/csync/csync-server/blob/master/images/selectCsync.png)
 
 4.Give your new container a name, and choose the size. Select `Request and Bind Public IP` from the Public IP dropdown. For your public port use `6005/tcp`.
 
-![CSync Image](https://github.ibm.com/MIL/dori/blob/master/images/create-options.png)
+![CSync Image](https://github.com/csync/csync-server/blob/master/images/create-options.png)
 
 5.Click `Create`:
 

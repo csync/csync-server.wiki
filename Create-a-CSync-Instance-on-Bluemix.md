@@ -1,11 +1,10 @@
-1.First you need to upload the CSync image to your bluemix registry. Follow the instructions [here](https://console.ng.bluemix.net/docs/containers/container_images_copying.html) to copy `ibmcom/csync` from dockerhub.
+1.First you need to upload the CSync image to your bluemix registry. Follow the instructions [here](https://console.ng.bluemix.net/docs/containers/container_images_copying.html) to copy `ibmcom/csync` from dockerhub. If you already have the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli/releases), you can use the [cf ic plugin](https://console.ng.bluemix.net/docs/containers/container_cli_cfic_install.html) and run the following command: 
 
- Example Command:
  ```
  cf ic cpi ibmcom/csync registry.ng.bluemix.net/{your_namespace}/{test_image_name}:{tag_name}
  ```
 
-2.Once you have the csync image in your bluemix registry, sign in to your [Bluemix Console](https://console.ng.bluemix.net/dashboard/containers)
+2.Once you have the CSync image in your bluemix registry, sign in to your [Bluemix Console](https://console.ng.bluemix.net/dashboard/containers)
 
 3.In the dashboard, click the `Create Containers` button as shown in the screenshot below:
 
@@ -15,7 +14,7 @@
 
 ![CSync Image](https://github.com/csync/csync-server/blob/master/images/selectCsync.png)
 
-4.Give your new container a name and choose the size. Select `Request and Bind Public IP` from the Public IP dropdown. For your public port, use `6005/tcp`.
+4.Give your new container a name and choose the size you need. Select `Request and Bind Public IP` from the Public IP dropdown. For your public port, use `6005/tcp`.
 
 ![CSync Image](https://github.com/csync/csync-server/blob/master/images/create-options.png)
 

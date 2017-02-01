@@ -9,7 +9,7 @@
 
 3.In the dashboard click `Create Containers` button as shown in the screenshot below:
 
-![Start Containers](https://github.ibm.com/MIL/dori/blob/master/images/sContainers.png)
+![Start Containers](https://github.com/csync/csync-server/blob/master/images/createContainers.png)
 
 3.Select the CSync image you uploaded. 
 

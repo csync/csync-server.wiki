@@ -25,4 +25,4 @@
 
 ![CSync Image](https://github.com/csync/csync-server/blob/master/images/running.png)
 
-7.Use this IP address as `Host` and 6005 as your `Port` when connecting to csync in your application.
+7.Use this IP address as `Host` and 6005 as your `Port` when connecting to CSync in your application.

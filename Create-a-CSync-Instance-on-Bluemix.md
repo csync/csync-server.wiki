@@ -1,1 +1,28 @@
-1.Coming Soon
+1.First we need to upload the csync image to your bluemix registry. Follow the instruction [here](https://console.ng.bluemix.net/docs/containers/container_images_copying.html) to copy `ibmcom/csync` from dockerhub.
+
+ Example Command:
+ ```
+ cf ic cpi ibmcom/csync registry.ng.bluemix.net/your_namespace/test_image_name:csynctest
+ ```
+
+2.Once you have the csync image in your bluemix registry, sign in to your [Bluemix Console](https://console.ng.bluemix.net/dashboard/containers)
+
+3.In the dashboard click `Create Containers` button as shown in the screenshot below:
+
+![Start Containers](https://github.ibm.com/MIL/dori/blob/master/images/sContainers.png)
+
+3.Select the CSync image you uploaded. 
+
+![CSync Image](https://github.ibm.com/MIL/dori/blob/master/images/selectCsync.png)
+
+4.Give your new container a name, and choose the size. Select `Request and Bind Public IP` from the Public IP dropdown. For your public port use `6005/tcp`.
+
+![CSync Image](https://github.ibm.com/MIL/dori/blob/master/images/create-options.png)
+
+5.Click `Create`:
+
+6.Bluemix will start building your container:
+
+Once the container is running, check the `Container Details`. If the Public IP says `None`, click the arrow and choose the IP address to use or choose `Request and Bind Public IP`.
+
+7.Use this IP address as `Host` and 6005 as your `Port` when connecting to csync in your application.

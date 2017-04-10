@@ -1,6 +1,6 @@
 1. Pull csync/csync-server from github and follow the steps to create an image.
-2. Navigate to /agent/target/docker/stage and append “EXPOSE 6005” without the quotes to the Dockerfile
-3. Compress the DockerFile, the opt folder, and vinegar.sh into a zip file. Make sure these files are at the root of the zip file. You will need this file later on
+2. Navigate to /target/docker/stage and append “EXPOSE 6005” without the quotes to the Dockerfile
+3. Compress the DockerFile, the opt folder into a zip file. Make sure these files are at the root of the zip file. You will need this file later on
 4. Navigate to https://console.aws.amazon.com/elasticbeanstalk/
 5. Click on Create New Application in the top right
 6. Provide a Name and Description for your new application.

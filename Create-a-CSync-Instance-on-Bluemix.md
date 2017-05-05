@@ -1,4 +1,4 @@
-1.First you need to upload the CSync image to your bluemix registry. Follow the instructions [here](https://console.ng.bluemix.net/docs/containers/container_images_copying.html) to copy `ibmcom/csync` from dockerhub. If you already have the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli/releases), you can use the [cf ic plugin](https://console.ng.bluemix.net/docs/containers/container_cli_cfic_install.html) and run the following command: 
+1.First you need to upload the CSync image to your bluemix registry. Follow the instructions [here](https://console.ng.bluemix.net/docs/containers/container_images_adding_ov.html#container_images_copying) to copy `ibmcom/csync` from dockerhub. If you already have the [Cloud Foundry CLI](https://github.com/cloudfoundry/cli/releases), you can use the [cf ic plugin](https://console.ng.bluemix.net/docs/containers/container_cli_cfic_install.html) and run the following command: 
 
  ```
  cf ic cpi ibmcom/csync registry.ng.bluemix.net/{your_namespace}/{test_image_name}:{tag_name}
